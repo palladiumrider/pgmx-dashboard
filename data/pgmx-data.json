@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-03T10:00:50",
-  "date_today": "2026-12-03",
-  "date_dod": "2026-12-02",
-  "date_dod_spot": "2026-12-01",
-  "date_wow": "2026-11-26",
-  "cny_usd_rate": 0.15014,
-  "usd_cny_rate": 6.6605,
+  "generated": "2026-12-04T16:50:40",
+  "date_today": "2026-12-04",
+  "date_dod": "2026-12-03",
+  "date_dod_spot": "2026-12-02",
+  "date_wow": "2026-11-27",
+  "cny_usd_rate": 0.14991,
+  "usd_cny_rate": 6.6707,
   "pt_fwd_adjustment": -5.5,
   "pd_fwd_adjustment": -0.5,
   "fwd_days": null,
@@ -17,9 +17,9 @@
   "pt_fwd_usd_oz": null,
   "pt_fwd_dod": null,
   "pt_fwd_wow": null,
-  "pt_gfex_settle_cny_g": 328.25,
-  "pt_gfex_settle_dod": 316.0,
-  "pt_gfex_settle_wow": 312.05,
+  "pt_gfex_settle_cny_g": 325.9,
+  "pt_gfex_settle_dod": 314.3,
+  "pt_gfex_settle_wow": 322.75,
   "pt_premium_usd_oz": null,
   "pt_premium_pct": null,
   "pt_premium_usd_oz_dod": null,
@@ -32,9 +32,9 @@
   "pd_fwd_usd_oz": null,
   "pd_fwd_dod": null,
   "pd_fwd_wow": null,
-  "pd_gfex_settle_cny_g": 227.8,
-  "pd_gfex_settle_dod": 209.9,
-  "pd_gfex_settle_wow": 206.6,
+  "pd_gfex_settle_cny_g": 227.2,
+  "pd_gfex_settle_dod": 210.3,
+  "pd_gfex_settle_wow": 213.3,
   "pd_premium_usd_oz": null,
   "pd_premium_pct": null,
   "pd_premium_usd_oz_dod": null,
@@ -306,16 +306,6 @@
           "settle": 403.9,
           "volume": 8,
           "oi": 84
-        },
-        {
-          "date": "2026-07-15",
-          "open": 408.85,
-          "high": 412.95,
-          "low": 408.85,
-          "close": 410.9,
-          "settle": 411.9,
-          "volume": 20,
-          "oi": 89
         },
         {
           "date": "2026-07-16",
@@ -636,16 +626,6 @@
           "settle": 458.2,
           "volume": 38,
           "oi": 383
-        },
-        {
-          "date": "2026-08-31",
-          "open": 453.5,
-          "high": 454.75,
-          "low": 446.05,
-          "close": 448.45,
-          "settle": 449.55,
-          "volume": 103,
-          "oi": 401
         },
         {
           "date": "2026-09-01",
@@ -1266,45 +1246,55 @@
           "settle": 328.25,
           "volume": 18237,
           "oi": 18819
+        },
+        {
+          "date": "2026-12-04",
+          "open": 331.6,
+          "high": 333.65,
+          "low": 317.2,
+          "close": 318.7,
+          "settle": 325.9,
+          "volume": 14091,
+          "oi": 18812
         }
       ]
     },
     "oi_table": [
       {
         "contract": "pt2612",
-        "oi": 148,
-        "dod_pct": -65.58,
-        "wow_pct": -91.17
+        "oi": 143,
+        "dod_pct": -3.38,
+        "wow_pct": -87.85
       },
       {
         "contract": "pt2702",
-        "oi": 18819,
-        "dod_pct": 10.5,
-        "wow_pct": 16.61
+        "oi": 18812,
+        "dod_pct": -0.04,
+        "wow_pct": 11.43
       },
       {
         "contract": "pt2704",
-        "oi": 2839,
-        "dod_pct": 29.81,
-        "wow_pct": 117.21
+        "oi": 2721,
+        "dod_pct": -4.16,
+        "wow_pct": 36.12
       },
       {
         "contract": "pt2706",
-        "oi": 893,
-        "dod_pct": 3.96,
-        "wow_pct": 29.61
+        "oi": 896,
+        "dod_pct": 0.34,
+        "wow_pct": 15.61
       },
       {
         "contract": "pt2708",
         "oi": 217,
-        "dod_pct": 2.36,
-        "wow_pct": 6.37
+        "dod_pct": 0.0,
+        "wow_pct": 5.34
       },
       {
         "contract": "pt2710",
-        "oi": 114,
-        "dod_pct": 3.64,
-        "wow_pct": 56.16
+        "oi": 117,
+        "dod_pct": 2.63,
+        "wow_pct": 34.48
       }
     ]
   },
@@ -1571,16 +1561,6 @@
           "settle": 310.05,
           "volume": 27,
           "oi": 212
-        },
-        {
-          "date": "2026-07-15",
-          "open": 316.45,
-          "high": 320.1,
-          "low": 316.45,
-          "close": 320.1,
-          "settle": 318.7,
-          "volume": 7,
-          "oi": 210
         },
         {
           "date": "2026-07-16",
@@ -1901,16 +1881,6 @@
           "settle": 328.05,
           "volume": 29,
           "oi": 357
-        },
-        {
-          "date": "2026-08-31",
-          "open": 337.1,
-          "high": 337.65,
-          "low": 329.85,
-          "close": 334.4,
-          "settle": 334.2,
-          "volume": 107,
-          "oi": 374
         },
         {
           "date": "2026-09-01",
@@ -2531,6 +2501,16 @@
           "settle": 227.8,
           "volume": 26122,
           "oi": 15936
+        },
+        {
+          "date": "2026-12-04",
+          "open": 226.9,
+          "high": 233.45,
+          "low": 220.15,
+          "close": 221.35,
+          "settle": 227.2,
+          "volume": 25043,
+          "oi": 15805
         }
       ]
     },
@@ -2538,38 +2518,38 @@
       {
         "contract": "pd2612",
         "oi": 144,
-        "dod_pct": 3.6,
-        "wow_pct": -91.42
+        "dod_pct": 0.0,
+        "wow_pct": -89.12
       },
       {
         "contract": "pd2702",
-        "oi": 15936,
-        "dod_pct": 3.18,
-        "wow_pct": 20.71
+        "oi": 15805,
+        "dod_pct": -0.82,
+        "wow_pct": 13.05
       },
       {
         "contract": "pd2704",
-        "oi": 1635,
-        "dod_pct": 11.07,
-        "wow_pct": 25.48
+        "oi": 1735,
+        "dod_pct": 6.12,
+        "wow_pct": 31.34
       },
       {
         "contract": "pd2706",
-        "oi": 615,
-        "dod_pct": -1.28,
-        "wow_pct": 10.02
+        "oi": 623,
+        "dod_pct": 1.3,
+        "wow_pct": 9.3
       },
       {
         "contract": "pd2708",
-        "oi": 119,
-        "dod_pct": 4.39,
-        "wow_pct": 38.37
+        "oi": 112,
+        "dod_pct": -5.88,
+        "wow_pct": 25.84
       },
       {
         "contract": "pd2710",
-        "oi": 68,
-        "dod_pct": 7.94,
-        "wow_pct": 70.0
+        "oi": 69,
+        "dod_pct": 1.47,
+        "wow_pct": 38.0
       }
     ]
   }
